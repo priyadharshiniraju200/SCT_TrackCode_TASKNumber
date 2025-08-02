@@ -1,0 +1,113 @@
+.section{
+  padding-top: 100px;
+  margin-top: 100px;
+}
+.todo-container{
+  font-family: 'Segoe UI', sans-serif;
+  height: 600px;
+  background-image:url('./images/matt-gross-9aCkSl6YcXg-unsplash\ \(1\).jpg');
+  background-attachment: fixed; 
+  background-size: cover;
+  padding: 20px;
+  border-radius: 20px;
+  width: 400px;
+  box-shadow: 0 8px 16px rgba(101, 8, 145, 0.3);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  position: relative;
+  margin: 0 auto;
+  transition: transform 0.3s ease;
+}
+
+.todo-container:hover {
+    
+  transform: scale(1.03);
+}
+
+.todo {
+    
+  color: white;
+  font-size: 36px;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 5px #000;
+}
+
+.input-section {
+  display: flex;
+  width: 100%;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.input-section input {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid white;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.8);
+  outline: none;
+  transition: box-shadow 0.3s;
+}
+
+.input-section input:focus {
+  box-shadow: 0 0 10px #fff;
+}
+
+.input-section button {
+  padding: 10px 15px;
+  background-color: blueviolet;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.input-section button:hover {
+  background-color: white;
+  color: blueviolet;
+}
+
+.todo-list {
+    
+  list-style: none;
+  padding: 0;
+  width: 100%;
+}
+
+.todo-list li {
+    
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  margin-bottom: 8px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid white;
+  color: white;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+.todo-list li:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+.todo-list li.completed span {
+  text-decoration: line-through;
+  color: #ccc;
+}
+
+.todo-list li button {
+  background-color: rgb(46, 8, 134);
+  border: none;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.todo-list li button:hover {
+  background-color: white;
+}
